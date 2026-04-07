@@ -1,0 +1,1 @@
+# Strinova-Kanami-s-galgame
